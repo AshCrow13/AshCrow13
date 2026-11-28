@@ -3,10 +3,10 @@
 Estudiante de último año (en tesis) de **Ingeniería Civil en Informática** en la **Universidad del Bío-Bío** (Concepción, Chile).  
 Enfocado en **Desarrollo de Software (Backend / Full-Stack)**, **DevOps / Automatización** y aplicaciones prácticas con **IA y Visión Artificial**.
 
-- 🎓 **Tesis en curso:** Diseño de un prototipo traductor de **SQL espacial a lenguaje natural** utilizando **LLMs**.
-- 💼 **Experiencia práctica:** Automatización de procesos en **MasterBase®** (Ene–Feb 2026), desarrollo Android/Python/Arduino en el **Laboratorio de Robótica CIM (UBB)** (2024–2025) y desarrollo web/backend en **FIF Falabella** (2023).
-- 🌱 **Intereses actuales:** Arquitectura de software, contenedores e infraestructura CI/CD, APIs escalables y LLMs aplicados.
-- 📫 **Contacto:** `oi.castro.g@hotmail.com` *(o LinkedIn pendiente)*
+- **Tesis en curso:** Diseño de un prototipo traductor de **SQL espacial a lenguaje natural** utilizando **LLMs**.
+- **Experiencia práctica:** Automatización de procesos en **MasterBase®** (Ene–Feb 2026), desarrollo Android/Python/Arduino en el **Laboratorio de Robótica CIM (UBB)** (2024–2025) y desarrollo web/backend en **FIF Falabella** (2023).
+- **Intereses actuales:** Arquitectura de software, contenedores e infraestructura CI/CD, APIs escalables y LLMs aplicados.
+- **Contacto:** `oi.castro.g@hotmail.com` *(o LinkedIn pendiente)*
 
 ---
 
