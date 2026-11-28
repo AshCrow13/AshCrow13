@@ -66,7 +66,7 @@ experiencia_practica:
 <summary>📊 Actividad y métricas en GitHub</summary>
 <br>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshCrow13&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshCrow13&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshCrow13&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" height="200" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshCrow13&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="200" />
 </div>
 </details>
