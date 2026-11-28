@@ -10,7 +10,7 @@ Enfocado en **Desarrollo de Software (Backend / Full-Stack)**, **DevOps / Automa
 
 ---
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
 | Proyecto | Descripción | Stack Principal |
 | :--- | :--- | :--- |
@@ -21,7 +21,7 @@ Enfocado en **Desarrollo de Software (Backend / Full-Stack)**, **DevOps / Automa
 
 ---
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 - **Lenguajes:** TypeScript, JavaScript, Python, Java, C, SQL
 - **Backend & Datos:** Node.js, NestJS, FastAPI, Prisma, PostgreSQL, MySQL, SQLite, Redis, BullMQ
