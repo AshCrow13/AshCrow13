@@ -4,7 +4,7 @@
 
 **Software Engineering (Full-Stack / Backend) · DevOps · Cybersecurity**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-castro-976611389/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-castro-dev/)
 [![Email](https://img.shields.io/badge/oi.castro.g%40hotmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:oi.castro.g@hotmail.com)
 [![Location](https://img.shields.io/badge/Concepci%C3%B3n%2C%20Chile-334155?style=flat-square)](https://github.com/AshCrow13)
 
@@ -66,7 +66,7 @@ experiencia_practica:
 <summary>📊 Actividad y métricas en GitHub</summary>
 <br>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshCrow13&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" height="220" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshCrow13&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="220" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshCrow13&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshCrow13&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="150" />
 </div>
 </details>
