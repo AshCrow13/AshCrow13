@@ -1,29 +1,72 @@
-### Hola, soy Omar Castro González 👋
+<div align="center">
 
-Estudiante de último año (en tesis) de **Ingeniería Civil en Informática** en la **Universidad del Bío-Bío** (Concepción, Chile).  
-Enfocado en **Desarrollo de Software (Backend / Full-Stack)**, **DevOps / Automatización** y aplicaciones prácticas con **IA y Visión Artificial**.
+# Omar Ignacio Castro González
 
-- **Tesis en curso:** Diseño de un prototipo traductor de **SQL espacial a lenguaje natural** utilizando **LLMs**.
-- **Experiencia práctica:** Automatización de procesos en **MasterBase®** (Ene–Feb 2026), desarrollo Android/Python/Arduino en el **Laboratorio de Robótica CIM (UBB)** (2024–2025) y desarrollo web/backend en **FIF Falabella** (2023).
-- **Intereses actuales:** Arquitectura de software, contenedores e infraestructura CI/CD, APIs escalables y LLMs aplicados.
-- **Contacto:** `oi.castro.g@hotmail.com` *(o LinkedIn pendiente)*
+**Software Engineering (Full-Stack / Backend) · DevOps · Cybersecurity**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-castro-976611389/)
+[![Email](https://img.shields.io/badge/oi.castro.g%40hotmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:oi.castro.g@hotmail.com)
+[![Location](https://img.shields.io/badge/Concepci%C3%B3n%2C%20Chile-334155?style=flat-square)](https://github.com/AshCrow13)
+
+</div>
+
+---
+
+### `omar.yml`
+
+```yaml
+perfil:
+  formacion: "Ingeniería Civil en Informática — Universidad del Bío-Bío (Último año, en tesis)"
+  tesis: "Prototipo traductor de SQL espacial a lenguaje natural mediante LLMs"
+  enfoque:
+    - "Ingeniería de Software (Full-Stack & Backend)"
+    - "DevOps, Contenedores & CI/CD"
+    - "Ciberseguridad & AppSec"
+
+experiencia_practica:
+  - empresa: "MasterBase® (Programa Academia)"
+    periodo: "Ene 2026 – Feb 2026"
+    rol: "Automatización de procesos (Configware) · Proyecto final: Mini-ERP funcional"
+  - empresa: "Laboratorio de Robótica CIM (UBB)"
+    periodo: "Sep 2024 – Mar 2025"
+    rol: "App móvil Android, módulos en Python e integración Arduino"
+  - empresa: "FIF Falabella"
+    periodo: "Mar 2023 – Jun 2023"
+    rol: "Desarrollo en aplicación web de pagos, pruebas backend y metodologías ágiles"
+```
 
 ---
 
 ### Proyectos Destacados
 
-| Proyecto | Descripción | Stack Principal |
+| Proyecto | Arquitectura & Valor | Stack |
 | :--- | :--- | :--- |
-| **[AgoraCampus](https://github.com/AshCrow13/AgoraCampus)** | Plataforma SaaS multi-tenant para Centros de Estudiantes universitarios enfocada en seguridad y tiempo real. | TypeScript, NestJS, Prisma, PostgreSQL, Redis/BullMQ, React, Docker, GitHub Actions |
-| **[NexoComanda](https://github.com/AshCrow13/NexoComanda)** | Sistema integral para operación de restaurantes con carta pública, RBAC, KDS e inventario. | Node.js, React, JWT, Swagger, Vitest/Supertest, Docker, Nginx, GitHub Actions |
-| **[visual-parts-catalog](https://github.com/AshCrow13/visual-parts-catalog)** | Reconocimiento visual, clasificación geométrica (Macho/Hembra) y catálogo CRUD de piezas industriales. | Python, FastAPI, OpenCV (SIFT + RANSAC), SQLite, React, TypeScript |
-| **[industrial-vision-lab](https://github.com/AshCrow13/industrial-vision-lab)** | Laboratorio modular y benchmark reproducible de visión artificial industrial con arquitectura de plugins. | Python, OpenCV, CLI, Benchmarking |
+| **[AgoraCampus](https://github.com/AshCrow13/AgoraCampus)** | SaaS multi-tenant para Centros de Estudiantes enfocada en seguridad, auditabilidad y tiempo real. Monorepo con CI/CD. | `TypeScript` `NestJS` `Prisma` `PostgreSQL` `Redis` `React` `Docker` |
+| **[NexoComanda](https://github.com/AshCrow13/NexoComanda)** | Sistema integral de restaurantes con JWT (`HttpOnly`), RBAC, KDS en tiempo real, OpenAPI/Swagger y reverse proxy. | `Node.js` `React` `Vitest` `Docker` `Nginx` `GitHub Actions` |
+| **[visual-parts-catalog](https://github.com/AshCrow13/visual-parts-catalog)** | Evolución full-stack de práctica CIM UBB: escaneo dual, clasificación geométrica (*Macho/Hembra*) y catálogo CRUD. | `Python` `FastAPI` `OpenCV` `SIFT/RANSAC` `SQLite` `React` |
+| **[industrial-vision-lab](https://github.com/AshCrow13/industrial-vision-lab)** | Benchmark reproducible de visión artificial industrial con arquitectura extensible por plugins y CLI. | `Python` `OpenCV` `CLI` `Benchmarking` |
 
 ---
 
 ### Stack Tecnológico
 
-- **Lenguajes:** TypeScript, JavaScript, Python, Java, C, SQL
-- **Backend & Datos:** Node.js, NestJS, FastAPI, Prisma, PostgreSQL, MySQL, SQLite, Redis, BullMQ
+<div align="center">
+
+[![Stack](https://skillicons.dev/icons?i=ts,js,py,java,c,nodejs,nestjs,fastapi,react,tailwind,prisma,postgres,mysql,sqlite,redis,docker,nginx,githubactions,linux,git&perline=10&theme=dark)](https://github.com/AshCrow13)
+
+</div>
+
+- **Backend & Datos:** TypeScript, Python, Java, Node.js, NestJS, FastAPI, Prisma, OpenAPI/Swagger, PostgreSQL, MySQL, SQLite, Redis/BullMQ
 - **Frontend & Móvil:** React, Vite, Tailwind CSS, Android, HTML5, CSS3
-- **DevOps & Calidad:** Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, Linux, Git, Vitest, Supertest
+- **DevOps, Infra & Seguridad:** Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, Linux, Git, JWT (`HttpOnly`), RBAC, Helmet, Vitest/Supertest
+
+---
+
+<details>
+<summary>📊 Actividad y métricas en GitHub</summary>
+<br>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AshCrow13&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshCrow13&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="150" />
+</div>
+</details>
