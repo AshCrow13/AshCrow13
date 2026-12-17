@@ -43,17 +43,17 @@ experiencia_practica:
 | Proyecto | Arquitectura & Valor | Stack |
 | :--- | :--- | :--- |
 | **[AgoraCampus](https://github.com/AshCrow13/AgoraCampus)** | SaaS multi-tenant para Centros de Estudiantes enfocada en seguridad, auditabilidad y tiempo real. Monorepo con CI/CD. | `TypeScript` `NestJS` `Prisma` `PostgreSQL` `Redis` `React` `Docker` |
-| **[Muvra](https://github.com/AshCrow13/Muvra)** | App móvil fitness offline-first bilingüe (ES/EN) con 120 ejercicios, BodyMap, modo demo y 56 tests automatizados. | `Expo` `React Native` `TypeScript` `Drizzle ORM` `SQLite` `Zustand` |
+| **[Muvra](https://github.com/AshCrow13/Muvra)** | App móvil fitness offline-first bilingüe (ES/EN) con 120 ejercicios, BodyMap, modo demo y 56 tests automatizados ([Demo Web](https://muvra.ashcrow13.workers.dev)). | `Expo` `React Native` `TypeScript` `Drizzle ORM` `SQLite` `Zustand` |
 | **[visual-parts-catalog](https://github.com/AshCrow13/visual-parts-catalog)** | Evolución full-stack de práctica CIM UBB: escaneo dual, clasificación geométrica (*Macho/Hembra*) y catálogo CRUD. | `Python` `FastAPI` `OpenCV` `SIFT/RANSAC` `SQLite` `React` |
-| **[PurpleNoBreak](https://github.com/AshCrow13/PurpleNoBreak)** | Extensión MV3 bilingüe (ES/EN) para Firefox/Chrome orientada a continuidad en Twitch, con popup accesible, tests y CI. | `JavaScript` `Manifest V3` `WebExtensions` `node --test` `CI` |
+| **[PurpleNoBreak](https://github.com/AshCrow13/PurpleNoBreak)** | Extensión MV3 bilingüe (ES/EN) para Firefox/Chrome orientada a continuidad en Twitch, con popup accesible, tests, CI y [Release v0.3.1](https://github.com/AshCrow13/PurpleNoBreak/releases/tag/v0.3.1). | `JavaScript` `Manifest V3` `WebExtensions` `node --test` `CI` |
 
 ### Portafolio y Proyectos de Soporte (Tier 2)
 
-- **[portfolio-landing](https://github.com/AshCrow13/portfolio-landing)** — Landing page bilingüe ES/EN (`Astro 7` + `Tailwind CSS v4`, lista para `ashcrow13.github.io/portfolio-landing/`).
-- **[NexoComanda](https://github.com/AshCrow13/NexoComanda)** — Sistema integral para restaurantes con JWT (`HttpOnly`), RBAC, KDS en tiempo real, OpenAPI/Swagger, Docker y Nginx.
+- **[portfolio-landing](https://github.com/AshCrow13/portfolio-landing)** — Portafolio profesional bilingüe ES/EN (`Astro 7` + `Tailwind CSS v4`, en vivo en [`ashcrow13.github.io/portfolio-landing/`](https://ashcrow13.github.io/portfolio-landing/)).
+- **[NexoComanda](https://github.com/AshCrow13/NexoComanda)** — Sistema integral para restaurantes con JWT (`HttpOnly`), RBAC, KDS en tiempo real, OpenAPI/Swagger, Docker y Nginx ([Demo en vivo](https://nexocomanda.onrender.com)).
 - **[clasificador-arte-cnn](https://github.com/AshCrow13/clasificador-arte-cnn)** — Clasificador de estilos artísticos (`ResNet50V2` + `Grad-CAM` + `Gradio`) con Docker y CI.
 - **[industrial-vision-lab](https://github.com/AshCrow13/industrial-vision-lab)** — Benchmark reproducible de visión artificial con CLI y 27 tests en `pytest`.
-- **[servicios-limpieza-concepcion](https://github.com/AshCrow13/servicios-limpieza-concepcion)** — Sitio comercial estático de alto rendimiento (`Astro SSG` + SEO local).
+- **[servicios-limpieza-concepcion](https://github.com/AshCrow13/servicios-limpieza-concepcion)** — Sitio comercial estático de alto rendimiento (`Astro SSG` + SEO local, [Demo en vivo](https://servicios-limpieza-concepcion.ashcrow13.workers.dev)).
 
 ---
 
