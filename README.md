@@ -52,7 +52,7 @@ experiencia_practica:
 - **[portfolio-landing](https://github.com/AshCrow13/portfolio-landing)** — Portafolio profesional bilingüe ES/EN (`Astro 7` + `Tailwind CSS v4`, en vivo en [`ashcrow13.github.io/portfolio-landing/`](https://ashcrow13.github.io/portfolio-landing/)).
 - **[NexoComanda](https://github.com/AshCrow13/NexoComanda)** — Sistema integral para restaurantes con JWT (`HttpOnly`), RBAC, KDS en tiempo real, OpenAPI/Swagger, Docker y Nginx ([Demo en vivo](https://nexocomanda.onrender.com)).
 - **[clasificador-arte-cnn](https://github.com/AshCrow13/clasificador-arte-cnn)** — Clasificador de estilos artísticos (`ResNet50V2` + `Grad-CAM` + `Gradio`) con Docker y CI.
-- **[industrial-vision-lab](https://github.com/AshCrow13/industrial-vision-lab)** — Benchmark reproducible de visión artificial con CLI y 27 tests en `pytest`.
+- **[industrial-vision-lab](https://github.com/AshCrow13/industrial-vision-lab)** — Benchmark reproducible de visión artificial con CLI y 28 tests en `pytest`.
 - **[servicios-limpieza-concepcion](https://github.com/AshCrow13/servicios-limpieza-concepcion)** — Sitio comercial estático de alto rendimiento (`Astro SSG` + SEO local, [Demo en vivo](https://servicios-limpieza-concepcion.ashcrow13.workers.dev)).
 
 ---
